@@ -4,112 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About — The Stiletto Vault</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Crimson+Pro:ital,wght@0,300;1,300&display=swap" rel="stylesheet" />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet" />
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --bg: #080808;
-      --surface: #0f0f0f;
-      --border: #1e1e1e;
-      --gold: #B8860B;
-      --gold-lt: #d4a843;
-      --text: #d4cfc5;
-      --muted: #5a5550;
-    }
-    html, body {
-      min-height: 100vh;
-      background: var(--bg);
-      color: var(--text);
-      font-family: 'Crimson Pro', serif;
-    }
-    .container {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 64px 32px 80px;
-    }
-    .back {
-      display: inline-block;
-      font-family: 'Cinzel', serif;
-      font-size: 10px;
-      letter-spacing: 0.2em;
-      color: var(--muted);
-      text-decoration: none;
-      text-transform: uppercase;
-      margin-bottom: 48px;
-      transition: color 0.2s;
-    }
-    .back:hover { color: var(--gold-lt); }
-    .brand {
-      font-family: 'Cinzel', serif;
-      font-size: 13px;
-      letter-spacing: 0.3em;
-      color: var(--gold);
-      text-transform: uppercase;
-      margin-bottom: 12px;
-    }
-    h1 {
-      font-family: 'Cinzel', serif;
-      font-size: 28px;
-      font-weight: 600;
-      color: var(--text);
-      letter-spacing: 0.1em;
-      margin-bottom: 8px;
-    }
-    .date {
-      font-size: 13px;
-      color: var(--muted);
-      letter-spacing: 0.08em;
-      margin-bottom: 48px;
-    }
-    .divider {
-      width: 100%;
-      height: 1px;
-      background: linear-gradient(to right, transparent, var(--gold), transparent);
-      opacity: 0.2;
-      margin-bottom: 48px;
-    }
-    h2 {
-      font-family: 'Cinzel', serif;
-      font-size: 14px;
-      font-weight: 600;
-      letter-spacing: 0.15em;
-      color: var(--gold-lt);
-      text-transform: uppercase;
-      margin-top: 40px;
-      margin-bottom: 16px;
-    }
-    p {
-      font-size: 16px;
-      line-height: 1.85;
-      color: var(--text);
-      margin-bottom: 16px;
-    }
-    ul {
-      padding-left: 24px;
-      margin-bottom: 16px;
-    }
-    li {
-      font-size: 16px;
-      line-height: 1.85;
-      color: var(--text);
-      margin-bottom: 8px;
-    }
-    a {
-      color: var(--gold-lt);
-      text-decoration: none;
-    }
-    a:hover { text-decoration: underline; }
-    .footer {
-      margin-top: 64px;
-      padding-top: 24px;
-      border-top: 1px solid var(--border);
-      font-family: 'Cinzel', serif;
-      font-size: 9px;
-      letter-spacing: 0.25em;
-      color: var(--muted);
-      text-transform: uppercase;
-      text-align: center;
-    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--bg:#fafaf9;--line:#e6e5e2;--text:#141414;--muted:#6b6a67;--accent:#e11d48;color-scheme:light dark}
+    @media (prefers-color-scheme:dark){:root{--bg:#111;--line:#2c2c2c;--text:#f4f4f2;--muted:#a3a29f;--accent:#fb3b62}}
+    body{background:var(--bg);color:var(--text);font-family:'Satoshi',system-ui,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+    .container{max-width:720px;margin:0 auto;padding:40px 20px 72px}
+    .back{display:inline-block;color:var(--muted);text-decoration:none;font-size:15px;margin-bottom:40px}.back:hover{color:var(--text)}
+    .brand{font-weight:700;font-size:15px;color:var(--accent)}
+    h1{font-size:clamp(2rem,6vw,3rem);line-height:1.1;letter-spacing:-.03em;margin:6px 0 8px}
+    .date{color:var(--muted);font-size:14px}.divider{height:1px;background:var(--line);margin:28px 0}
+    h2{font-size:1.25rem;letter-spacing:-.01em;margin:32px 0 8px}p{margin-bottom:16px}
+    ul{padding-left:22px;margin-bottom:16px}li{margin-bottom:8px}a{color:var(--accent)}
+    .footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-align:center}
   </style>
 </head>
 <body>
@@ -117,13 +25,15 @@
   <a class="back" href="/">← Back to The Stiletto Vault</a>
   <div class="brand">The Stiletto Vault</div>
   <h1>About</h1>
-  <div class="date">Last updated: September 29, 2026</div>
+  <div class="date">Last updated: December 2, 2026</div>
   <div class="divider"></div>
 
-<p>The Stiletto Vault is an independent curation project for statement high heels — stilettos, platforms and boots with a dark, luxurious edge.</p>
-<p>We browse thousands of listings and pick only a handful: well-reviewed styles, from sellers with a real sales history, at a fair price. Each pick is shown with our own styled visuals and a short note on why it made the cut.</p>
+<p>The Stiletto Vault is an independent curation project for statement high heels — stilettos, platforms and boots.</p>
+<p>Our home page shows designer pairs, worn by Ina. Lower-priced styles from other stores have their own page, <a href="finds.html">Everyday finds</a>.</p>
+<h2>Ina is AI</h2>
+<p>Ina is a fictional character. Her photos and videos are created with AI, based on the real product. The shoe you receive may differ in small details, so always check the brand's own photos before you buy.</p>
 <h2>What we are not</h2>
-<p>We are not a store and we do not sell anything ourselves. We never hold payment, shipping or personal details. Every purchase happens directly on the retailer's own website (such as AliExpress, Amazon or the brand's official shop), under that retailer's terms, prices and return policy.</p>
+<p>We are not a store and we do not sell anything ourselves. We never hold payment, shipping or personal details. Every purchase happens directly on the retailer's own website (such as AliExpress or the brand's official shop), under that retailer's terms, prices and return policy.</p>
 <h2>How we earn</h2>
 <p>Some links on this site are affiliate links. Read exactly how that works on our <a href="disclosure.html">Affiliate Disclosure</a> page.</p>
   <div class="footer"><p style="text-align:center"><a href="about.html">About</a> · <a href="disclosure.html">Affiliate Disclosure</a> · <a href="contact.html">Contact</a> · <a href="privacy-policy.html">Privacy</a></p>The Stiletto Vault © 2026</div>
